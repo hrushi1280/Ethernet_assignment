@@ -1,0 +1,12 @@
+[Vehicle ECU] UDP mode, sending to 127.0.0.1:5000
+[Vehicle ECU] sent  seq=1    speed= 27.1 km/h  rpm=1683  steer=   8.9 deg  temp=25.5 C
+[Vehicle ECU] WARNING: ICMP port unreachable for an earlier datagram (Dashboard ECU not running?)
+[Vehicle ECU] sent  seq=2    speed= 23.6 km/h  rpm=1552  steer=  16.9 deg  temp=26.0 C
+[Vehicle ECU] WARNING: ICMP port unreachable for an earlier datagram (Dashboard ECU not running?)
+[Vehicle ECU] sent  seq=3    speed= 24.9 km/h  rpm=1619  steer=  23.5 deg  temp=26.5 C
+[Vehicle ECU] WARNING: ICMP port unreachable for an earlier datagram (Dashboard ECU not running?)
+[Vehicle ECU] sent  seq=4    speed= 26.4 km/h  rpm=1689  steer=  28.0 deg  temp=27.0 C
+[Vehicle ECU] WARNING: ICMP port unreachable for an earlier datagram (Dashboard ECU not running?)
+[Vehicle ECU] sent  seq=5    speed= 23.4 km/h  rpm=1523  steer=  29.9 deg  temp=27.5 C
+[Vehicle ECU] stopped. messages sent=5, send errors=4
+exit=0

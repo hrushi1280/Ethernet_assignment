@@ -1,0 +1,8 @@
+[Dashboard ECU] UDP mode, listening on 127.0.0.1:5000
+[Dashboard ECU] no data for 5 s ...
+
+[Dashboard ECU] ---- summary ----
+[Dashboard ECU] received      : 0
+[Dashboard ECU] lost (gaps)   : 0
+[Dashboard ECU] out of order  : 0
+[Dashboard ECU] malformed     : 0

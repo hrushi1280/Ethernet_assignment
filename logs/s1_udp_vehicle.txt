@@ -1,0 +1,12 @@
+[Vehicle ECU] UDP mode, sending to 127.0.0.1:5000
+[Vehicle ECU] sent  seq=1    speed= 33.6 km/h  rpm=1917  steer=   8.9 deg  temp=25.5 C
+[Vehicle ECU] sent  seq=2    speed= 33.4 km/h  rpm=1833  steer=  16.9 deg  temp=26.0 C
+[Vehicle ECU] sent  seq=3    speed= 32.4 km/h  rpm=1825  steer=  23.5 deg  temp=26.5 C
+[Vehicle ECU] sent  seq=4    speed= 34.7 km/h  rpm=1889  steer=  28.0 deg  temp=27.0 C
+[Vehicle ECU] sent  seq=5    speed= 36.5 km/h  rpm=1918  steer=  29.9 deg  temp=27.5 C
+[Vehicle ECU] sent  seq=6    speed= 34.8 km/h  rpm=1893  steer=  29.2 deg  temp=28.0 C
+[Vehicle ECU] sent  seq=7    speed= 35.8 km/h  rpm=1936  steer=  25.9 deg  temp=28.5 C
+[Vehicle ECU] sent  seq=8    speed= 37.3 km/h  rpm=1981  steer=  20.3 deg  temp=29.0 C
+[Vehicle ECU] sent  seq=9    speed= 34.8 km/h  rpm=1933  steer=  12.8 deg  temp=29.5 C
+[Vehicle ECU] sent  seq=10   speed= 37.3 km/h  rpm=1961  steer=   4.2 deg  temp=30.0 C
+[Vehicle ECU] stopped. messages sent=10, send errors=0

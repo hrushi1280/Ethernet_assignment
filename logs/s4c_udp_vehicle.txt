@@ -1,0 +1,6 @@
+[Vehicle ECU] UDP mode, sending to 10.253.0.1:5000
+[Vehicle ECU] seq=1 send failed: Operation not permitted
+[Vehicle ECU] seq=2 send failed: Operation not permitted
+[Vehicle ECU] seq=3 send failed: Operation not permitted
+[Vehicle ECU] stopped. messages sent=0, send errors=3
+exit=3

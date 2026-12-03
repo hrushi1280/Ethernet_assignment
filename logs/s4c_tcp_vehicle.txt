@@ -1,0 +1,8 @@
+[Vehicle ECU] TCP mode, connecting to 10.253.0.1:5000 ...
+[Vehicle ECU] TCP connect attempt 1/2 failed: timed out (host unreachable?)
+[Vehicle ECU] TCP connect attempt 2/2 failed: timed out (host unreachable?)
+[Vehicle ECU] could not connect, giving up
+
+real	0m7.187s
+user	0m0.002s
+sys	0m0.000s

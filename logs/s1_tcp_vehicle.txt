@@ -1,0 +1,13 @@
+[Vehicle ECU] TCP mode, connecting to 127.0.0.1:5000 ...
+[Vehicle ECU] connected
+[Vehicle ECU] sent  seq=1    speed= 30.9 km/h  rpm=1765  steer=   8.9 deg  temp=25.5 C
+[Vehicle ECU] sent  seq=2    speed= 31.9 km/h  rpm=1839  steer=  16.9 deg  temp=26.0 C
+[Vehicle ECU] sent  seq=3    speed= 34.1 km/h  rpm=1911  steer=  23.5 deg  temp=26.5 C
+[Vehicle ECU] sent  seq=4    speed= 33.1 km/h  rpm=1869  steer=  28.0 deg  temp=27.0 C
+[Vehicle ECU] sent  seq=5    speed= 31.9 km/h  rpm=1822  steer=  29.9 deg  temp=27.5 C
+[Vehicle ECU] sent  seq=6    speed= 34.7 km/h  rpm=1900  steer=  29.2 deg  temp=28.0 C
+[Vehicle ECU] sent  seq=7    speed= 37.5 km/h  rpm=1955  steer=  25.9 deg  temp=28.5 C
+[Vehicle ECU] sent  seq=8    speed= 40.2 km/h  rpm=2056  steer=  20.3 deg  temp=29.0 C
+[Vehicle ECU] sent  seq=9    speed= 42.5 km/h  rpm=2176  steer=  12.8 deg  temp=29.5 C
+[Vehicle ECU] sent  seq=10   speed= 43.0 km/h  rpm=2187  steer=   4.2 deg  temp=30.0 C
+[Vehicle ECU] stopped. messages sent=10, send errors=0
